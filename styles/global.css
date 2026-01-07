@@ -29,4 +29,17 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
 
+a:hover {
+    cursor: pointer;
+    color: var(--brand-color);
+
+}
+
+.bg-surface-color {
+    background-color: var(--surface-color);
+}
